@@ -19,12 +19,17 @@ Procedure:
 4. Missing Word Prompting:
    •	"The capital of France is ____."
   •	"In photosynthesis, plants absorb sunlight to produce ____."
+### GENEARTED OUTPUT
+An AI-based personalized learning system analyzes student performance and provides customized learning materials.
+<H4>Evaluation of Prompting Techniques</H4>
+<img width="912" height="297" alt="image" src="https://github.com/user-attachments/assets/26b1ee29-a377-4f87-9f2a-225c71bd4c1c" />
 
 
 ### Conclusion 
+The four types of Prompt Engineering techniques were successfully executed using an AI-based personalized learning system scenario. Each prompting technique generated different outputs based on the instructions provided.
 
-
-Result: The various types of Prompts are executed successfully with generated the report.
+# Result: 
+The various types of Prompts are executed successfully with generated the report.
 
 
 
