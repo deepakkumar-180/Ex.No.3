@@ -21,7 +21,7 @@ Procedure:
   •	"In photosynthesis, plants absorb sunlight to produce ____."
 # prompt writting
 ## 1. Straightforward Prompting
-<h1>Definition:</h1>
+<h4>Definition:</h4>
 <p>Straightforward prompting gives a direct and simple instruction to an AI tool to generate the required response.</p>
 <h4>Prompt:</h4>
 <h5>"Explain how an AI-based personalized learning system helps students improve their academic performance in simple English. Give five points."</h5>
