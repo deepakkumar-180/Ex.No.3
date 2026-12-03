@@ -95,6 +95,7 @@ Example: If a student scores low in Mathematics but performs well in Science, th
 <img width="856" height="317" alt="image" src="https://github.com/user-attachments/assets/e2a38b6e-58e9-46e7-baf3-de2e66f1f185" />
 <h4>Evaluation:</h4>
 <p>Tabular Format Prompting provides well-organized information, Straightforward Prompting generates direct answers, Preceding Question Prompting provides better contextual explanations, and Missing Word Prompting is useful for completing sentences and testing knowledge.</p>
+
 ### Conclusion 
 The four types of Prompt Engineering techniques were successfully executed using an AI-based personalized learning system scenario. Each prompting technique generated different outputs based on the instructions provided.
 
